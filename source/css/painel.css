@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: roboto;
+}
+.navbar{
+
+    background-color: rgb(45, 150, 255);
+
+}
+.nav-item a{
+    font-size: 2.5vh;
+}
+.title{
+
+    margin-top: 15vh;
+
+}
+.main-ajustesaldo button{
+
+    border-radius: 0.7vh;
+    padding: 0.9vh;
+    width: 22vh;
+    background-color: rgb(45, 150, 255);
+    color: white;
+    border: none;
+    width: auto;
+}
+.main-ajustesaldo input{
+
+    border: 1px solid rgb(45, 150, 255);
+    border-radius: 0.7vh;
+    padding: 0.9vh;
+
+}
+.card{
+
+    width: 50vh;
+    height: auto;
+    border: 1px solid rgba(0, 0, 0, 0.242);
+    padding: 3vh;
+    box-shadow: 0 7px 7px rgba(0, 0, 0, 0.207); /* Sombra bem leve e espalhada */
+    border-radius: 2vh;
+}
+
+

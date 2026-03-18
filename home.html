@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My financy</title>
+    <link rel="stylesheet" href="source/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="icon" type="image/png" href="source/img/ChatGPT Image 5 de out. de 2025, 18_34_17.png">
+  </head>
+  <body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<header>
+      <nav class="navbar navbar-expand-sm navbar-light fixed-top">
+        <div class="container">
+          <a href="home.html" class="navbar-brand">
+            <img src="source/img/ChatGPT Image 14 de set. de 2025, 18_17_45.png" style="width: 26vh;
+            height: 10vh;">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-principal">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="nav-principal">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a href="home.html" class="nav-link text-light">Home</a></li>
+              <li class="nav-item"><a href="dashboard.html" class="nav-link text-light">Transações</a></li>
+              <li class="nav-item"><a href="painel.html" class="nav-link text-light">Painel</a></li>
+              
+              
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <div class="container">
+         <div class="main-colunas ">
+        
+        <div class="coluna1 d-flex justify-content-center align-items-center flex-column gap-5" >
+    <div class="main-balance ">
+      <h1 class="saldo-title">Saldo atual</h1>
+      <div class="saldo-txt d-flex justify-content-start align-items-center">
+        <h2 class="rs"> </h2>
+        <h2 class="saldo" id="saldo"></h2>
+      </div>
+      
+    </div>
+    
+    <div class="main-transactions d-flex justify-content-center align-items-center flex-column gap-3">
+      <h1>Adicionar transação</h1>
+      <div class="inputs d-flex justify-content-center align-items-center flex-column">
+        <input type="text" placeholder="Título" id="titulotransaction">
+        <input type="text" placeholder="Valor" id="titulovalor">
+        <input type="text" placeholder="Categoria" id="titulocategoria">
+        <div class="custom-select">
+    <select id="tipo-transacao">
+      <option selected disabled>Tipo da transação</option>
+      <option value="Entrada">Entrada</option>
+      <option value="Saida">Saida</option>
+    </select>
+  </div>
+      </div>
+      <div class="botao-add justify-content-center align-items-center ">
+        <button id="button-id">Adicionar Transação</button>
+      </div>
+    </div>
+      </div>
+
+    
+    
+    <div class="coluna2 d-flex justify-content-center align-items-center flex-column gap-" >
+    <div class="main-recent-transactions d-flex justify-content-center align-items-center flex-column gap- ">
+
+      <h1>Transações recentes</h1>
+      <div id="transactions" class="transactions d-flex justify-content-center align-items-center gap-2 flex-column">
+
+      </div>
+
+      <div id="transactions" class="transactions d-flex justify-content-start align-items- gap-2 flex-column"> 
+
+      </div>
+      <div id="transactions" class="transactions d-flex justify-content-start align-items- gap-2 flex-column"> 
+
+      </div> 
+
+    </div>
+     <div class="main-expenses text-center">
+      <h1>Despesas por categoria</h1>
+      <div class="main-grafico d-flex justify-content-center align-items-center flex-column">
+          <canvas id="myChart" width="280" height="280"></canvas>
+      </div>
+    </div>
+  </div>
+  </div>
+    </div>
+    
+
+
+    <script src="source/js/script.js"></script>
+    </body>
+    </html>
